@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="jp">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Conpatible" content="IE=edge">
+    <meta name="veiwport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="----Holy Grail layoutを使用したtext sample--">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="faviconc-3.ico">
+    <title>Holy Grail layoutstanderd0</title>
+  </head>
+  <body>
+    <header>
+      <img src="https://picsum.photos/1000/250" alt style="vertical-align: bottom;">
+      <img src="img/tabby-cloud1.jpg" alt="Tabbyの空">
+      Tabby's room
+      <div class="container">
+        <p><span>この日この時</span></p>
+
+        <script>
+          var today = new Date;
+          var todayTime = today.getFullYear() + '/' + (today.getMonth()+1) + '/' + today.getDate(); document.write('<p class="date">' + todayTime + '</p>')
+        </script>
+      </div>
+    </header>
+    <div>
+      <nav>left navigation
+        <a href="img/ペリカン1.jpg"><button class="bn29">navigation</button></a>
+      </nav>
+      <main>center
+        <blockquote lang="en">
+          英語の引用符
+        </blockquote>
+        <h4>動画の紹介です</h4>
+        <p>タイナソーのsoタイトルコールの動画です</p>
+        <video src="img/tainaso-so-title.mp4" width="300px" controls></video>
+        <p>なかなか思うようにはいきません</p>
+        <p><span class="notice">楽しいasobiをどう遊ぶか？のサイトも見て下さい</span></p>
+        <a href="https://asobi-select.aisirius.com/">asobi-selectへ</a>
+
+        
+        <div class="halftone">
+          <img src="img/ペリカン1.jpg" width="300px" alt="ペリカン">
+        </div>
+
+
+
+
+      </main>
+      <aside>right memo
+        <div class="memo1">
+          Tabbyの思いあれこれ
+        </div>
+        <div class="tategaki-wrap">
+          <div class="tategaki">
+            <h3 class="tategaki-title">世界を旅する<br>Tabbyは思う</h3>
+            <p>世界は多様性に満ちて、あらゆるものが生きて、
+            <br>また知らぬ間に消えていく、だから儚くて愛おしい<br>光を放つ、
+            <span class="highlight">それが連なって未来が創造</span>される
+            <br>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit. 
+            Reprehenderit, vel! Quasi?</p>
+          </div>
+        </div>
+
+
+      </aside>
+    </div>
+    <footer>
+      <div id="footer" class="container">
+        Copyright
+        <script>
+          var today = new Date();
+          var todayTime = today.getFullYear();
+          document.write('<p class="year">' + todayTime + '</p>')
+        </script>
+        Tabby's Adventure All Rights Reserved
+      </div>
+    </footer>
+  </body>
+</html>
